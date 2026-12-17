@@ -1,0 +1,11 @@
+*.res
+*.o
+*.bmp
+selftest.exe
+selftest.txt
+selftest-result.txt
+testgame.log
+*.exe
+dist/
+tools/
+selftest*.txt
